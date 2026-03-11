@@ -1,0 +1,466 @@
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar-Beschichtungen — Semesterarbeit</title>
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── HEADER / NAV ── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-label="Solar Paint Logo" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="17" stroke="var(--accent)" stroke-width="1.5" fill="none"/>
+          <circle cx="18" cy="18" r="6" fill="var(--accent)" opacity="0.9"/>
+          <!-- rays -->
+          <line x1="18" y1="2" x2="18" y2="7" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18" y1="29" x2="18" y2="34" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="2" y1="18" x2="7" y2="18" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="29" y1="18" x2="34" y2="18" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="6.1" y1="6.1" x2="9.6" y2="9.6" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="26.4" y1="26.4" x2="29.9" y2="29.9" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="29.9" y1="6.1" x2="26.4" y2="9.6" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="9.6" y1="26.4" x2="6.1" y2="29.9" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- paint drop inner -->
+          <path d="M18 13 Q21 17 18 22 Q15 17 18 13Z" fill="var(--color-bg)" opacity="0.6"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-title">Solar Paint</span>
+          <span class="logo-sub">Semesterarbeit 2026</span>
+        </div>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <a href="#grundlagen" class="nav-link" data-section="grundlagen">Grundlagen</a>
+        <a href="#schichtaufbau" class="nav-link" data-section="schichtaufbau">Schichtaufbau</a>
+        <a href="#anwendungen" class="nav-link" data-section="anwendungen">Anwendungen</a>
+        <a href="#labor" class="nav-link" data-section="labor">Labor</a>
+        <a href="#markt" class="nav-link" data-section="markt">Markt &amp; Wirtschaft</a>
+        <a href="#roadmap" class="nav-link" data-section="roadmap">Roadmap</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Theme wechseln">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/>
+            <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/>
+            <line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/>
+            <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menü öffnen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Semesterarbeit · Materials Science · 2026</div>
+      <h1 class="hero-title">Photovoltaische<br /><span class="accent-text">Solar-Beschichtungen</span></h1>
+      <p class="hero-subtitle">Solaraktive Lacke und adaptive Thermobeschichtungen für Industriehallen und Automobilanwendungen — von der Perowskit-Chemie bis zum Schichtsystem</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value accent-text">&gt;26%</span>
+          <span class="stat-label">Wirkungsgrad (Labor)</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value accent-text">5 µm</span>
+          <span class="stat-label">Schichtdicke</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value accent-text">1.100 h</span>
+          <span class="stat-label">Stabilitätsnachweis</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value accent-text">–25%</span>
+          <span class="stat-label">Kühlenergie-Einsparung</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#grundlagen" class="btn-primary">Themen erkunden</a>
+        <a href="#labor" class="btn-ghost">Laborprotokoll</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="layer-diagram">
+        <div class="layer" style="--c:#f4b942;--w:85%">
+          <span class="layer-label">8 — Schutzlack / Topcoat</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer" style="--c:#a3d977;--w:90%">
+          <span class="layer-label">7 — Transparente Elektrode (AgNW)</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer" style="--c:#4fc3f7;--w:80%">
+          <span class="layer-label">6 — HTL (Lochleiter)</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer active-layer" style="--c:#ff9d00;--w:100%">
+          <span class="layer-label">5 — ★ Perowskit-Aktivschicht</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer" style="--c:#4fc3f7;--w:80%">
+          <span class="layer-label">4 — ETL (Elektronenleiter)</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer" style="--c:#888;--w:88%">
+          <span class="layer-label">3 — Leitfähiger Primer</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer" style="--c:#b87333;--w:92%">
+          <span class="layer-label">2 — Korrosionsschutz</span>
+          <div class="layer-bar"></div>
+        </div>
+        <div class="layer" style="--c:#6e6e6e;--w:100%">
+          <span class="layer-label">1 — Metallsubstrat</span>
+          <div class="layer-bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MAIN CONTENT ── -->
+  <main class="main-content">
+
+    <!-- ── SECTION: GRUNDLAGEN ── -->
+    <section class="content-section" id="grundlagen">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Grundlagen &amp; Technologie</h2>
+          <p class="section-desc">Wissenschaftliche Basis der photovoltaischen Beschichtungen</p>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card expandable" data-id="was-ist-solar-paint">
+          <div class="card-header">
+            <div class="card-icon orange">☀️</div>
+            <div class="card-meta">
+              <h3 class="card-title">Was ist Solar Paint?</h3>
+              <p class="card-teaser">Grundkonzept für Nicht-Fachleute verständlich erklärt</p>
+            </div>
+            <button class="expand-btn" aria-label="Ausklappen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="card-body">
+            <p>Solar Paint ist eine Beschichtung, die wie eine Solarzelle funktioniert — aber aufgetragen wird wie ein klassischer Lack. Sie enthält Nanomaterialien, die Sonnenlicht in elektrischen Strom umwandeln.</p>
+            <div class="info-box">
+              <strong>Laien-Erklärung:</strong> Stell dir vor, jede Wand oder jedes Blech erzeugt Strom — einfach durch einen Anstrich. In der Farbe stecken winzige Bausteine, die Licht in Energie umwandeln. Die Energie wird über Kontakte am Rand abgegriffen, wie bei einer normalen Solarzelle.
+            </div>
+            <ul class="feature-list">
+              <li>Verarbeitung wie klassischer Lack (Rollen, Sprühen)</li>
+              <li>Keine separate Solaranlage nötig</li>
+              <li>Integration in bestehende Fassaden und Karosserieteile</li>
+              <li>Kombination mit Wärme-Funktionen möglich</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card expandable" data-id="perowskit">
+          <div class="card-header">
+            <div class="card-icon blue">🔬</div>
+            <div class="card-meta">
+              <h3 class="card-title">Perowskit-Chemie</h3>
+              <p class="card-teaser">ABX₃-Struktur, Bandlücke, bleifreie Alternativen</p>
+            </div>
+            <button class="expand-btn" aria-label="Ausklappen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="card-body">
+            <p>Perowskite sind die vielversprechendsten Materialien für Solar-Paint. Ihre Kristallstruktur (ABX₃) ermöglicht hohe Wirkungsgrade bei einfacher Verarbeitung.</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Parameter</th><th>Wert</th><th>Relevanz</th></tr></thead>
+                <tbody>
+                  <tr><td>Kristallstruktur</td><td>ABX₃</td><td>Bestimmt Bandlücke und Absorption</td></tr>
+                  <tr><td>Bandlücke (MAPbI₃)</td><td>1,55 eV</td><td>Optimal für Sonnenlicht-Absorb.</td></tr>
+                  <tr><td>Wirkungsgrad (Labor)</td><td>&gt;26 %</td><td>Vergleichbar mit Silizium</td></tr>
+                  <tr><td>Sprühbeschichtung PCE</td><td>17–21 %</td><td>Industriell relevant</td></tr>
+                  <tr><td>Schichtdicke</td><td>~500 nm</td><td>Extrem dünn, flexibel</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="info-box warning">
+              <strong>Bleifreie Alternativen:</strong> Zinn (Sn)-, Bismut (Bi)- und Kupfer (Cu)-basierte Perowskite — aktuell niedrigere PCE, aber keine Toxizitätsprobleme. Wichtig für EU-Zulassung.
+            </div>
+          </div>
+        </div>
+
+        <div class="card expandable" data-id="thermochrom">
+          <div class="card-header">
+            <div class="card-icon green">🌡️</div>
+            <div class="card-meta">
+              <h3 class="card-title">Thermochrome / TARC-Beschichtungen</h3>
+              <p class="card-teaser">Temperaturadaptive Kühlbeschichtungen (VO₂, PCM)</p>
+            </div>
+            <button class="expand-btn" aria-label="Ausklappen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="card-body">
+            <p>TARC (Temperature-Adaptive Radiative Coating) — Beschichtungen, die je nach Außentemperatur ihre optischen Eigenschaften anpassen und so Gebäude passiv kühlen oder heizen.</p>
+            <div class="two-col">
+              <div class="col-item">
+                <span class="col-label hot">Heiß → Kühlmodus</span>
+                <ul class="feature-list">
+                  <li>Lack wird hell/weiß</li>
+                  <li>Sonnenlicht wird reflektiert</li>
+                  <li>Wärme ins Weltall abgestrahlt</li>
+                  <li>ε ≈ 0,92 (hohes Emissionsvermögen)</li>
+                </ul>
+              </div>
+              <div class="col-item">
+                <span class="col-label cold">Kalt → Heizmodus</span>
+                <ul class="feature-list">
+                  <li>Lack wird dunkler</li>
+                  <li>Sonnenwärme wird absorbiert</li>
+                  <li>Gebäude wird wärmer gehalten</li>
+                  <li>ε ≈ 0,07 (niedriges Emissionsverm.)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="highlight-stat">
+              <span class="hs-value">10–25 %</span>
+              <span class="hs-label">Kühlenergie-Einsparung in gemäßigtem Klima (EnergyPlus-Simulationen)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card expandable" data-id="pcm">
+          <div class="card-header">
+            <div class="card-icon purple">💧</div>
+            <div class="card-meta">
+              <h3 class="card-title">PCM-Mikrokapseln</h3>
+              <p class="card-teaser">Phasenwechselmaterialien in Fassadenfarben</p>
+            </div>
+            <button class="expand-btn" aria-label="Ausklappen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="card-body">
+            <p>PCM (Phase Change Materials) werden mikroverkapselt in wasserbasierte Fassadenfarben eingemischt. Sie speichern Wärme latent und geben sie zeitversetzt ab — wie ein thermischer Puffer.</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Methode</th><th>Kapselwand</th><th>Effizienz</th></tr></thead>
+                <tbody>
+                  <tr><td>Interfazielle Polymerisation</td><td>PU/UF (Polymer)</td><td>Hoch, robust</td></tr>
+                  <tr><td>Sol-Gel-Prozess</td><td>SiO₂ (anorganisch)</td><td>Sehr UV-stabil</td></tr>
+                  <tr><td>Hybridkapselung</td><td>Polymer + SiO₂</td><td>Optimal für Fassaden</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="info-box">
+              <strong>Herausforderungen:</strong> Kapselmechanische Stabilität im Mischprozess, UV-Resistenz der Kapselwand, Langzeithaltbarkeit unter realen Wetterbedingungen (Prüfung: 1000 h QUV).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION: SCHICHTAUFBAU ── -->
+    <section class="content-section" id="schichtaufbau">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="4" rx="1"/><rect x="3" y="9" width="18" height="4" rx="1"/><rect x="3" y="15" width="18" height="4" rx="1"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Schichtaufbau</h2>
+          <p class="section-desc">Vollständiges 8-Schicht-System auf Metallsubstrat</p>
+        </div>
+      </div>
+
+      <div class="layer-explorer">
+        <div class="layer-list">
+          <div class="layer-item active" data-layer="0">
+            <div class="layer-num" style="background:#f4b942">8</div>
+            <div class="layer-info"><span class="li-name">Schutzlack / Topcoat</span><span class="li-thick">2–5 µm</span></div>
+          </div>
+          <div class="layer-item" data-layer="1">
+            <div class="layer-num" style="background:#a3d977">7</div>
+            <div class="layer-info"><span class="li-name">Transparente Elektrode (AgNW/ITO)</span><span class="li-thick">80–200 nm</span></div>
+          </div>
+          <div class="layer-item" data-layer="2">
+            <div class="layer-num" style="background:#4fc3f7">6</div>
+            <div class="layer-info"><span class="li-name">HTL — Lochleiter (Spiro-OMeTAD)</span><span class="li-thick">150–300 nm</span></div>
+          </div>
+          <div class="layer-item featured" data-layer="3">
+            <div class="layer-num" style="background:#ff9d00">5</div>
+            <div class="layer-info"><span class="li-name">★ Perowskit-Aktivschicht</span><span class="li-thick">400–600 nm</span></div>
+          </div>
+          <div class="layer-item" data-layer="4">
+            <div class="layer-num" style="background:#7ec8e3">4</div>
+            <div class="layer-info"><span class="li-name">ETL — Elektronenleiter (TiO₂/SnO₂)</span><span class="li-thick">20–50 nm</span></div>
+          </div>
+          <div class="layer-item" data-layer="5">
+            <div class="layer-num" style="background:#aaa">3</div>
+            <div class="layer-info"><span class="li-name">Leitfähiger Primer (ITO/ZnO)</span><span class="li-thick">100–150 nm</span></div>
+          </div>
+          <div class="layer-item" data-layer="6">
+            <div class="layer-num" style="background:#b87333">2</div>
+            <div class="layer-info"><span class="li-name">Korrosionsschutz (Zinkphosphat)</span><span class="li-thick">5–20 µm</span></div>
+          </div>
+          <div class="layer-item" data-layer="7">
+            <div class="layer-num" style="background:#6e6e6e">1</div>
+            <div class="layer-info"><span class="li-name">Metallsubstrat (Stahl/Aluminium)</span><span class="li-thick">0,5–3 mm</span></div>
+          </div>
+        </div>
+        <div class="layer-detail-panel">
+          <div class="layer-detail" id="layerDetail"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION: ANWENDUNGEN ── -->
+    <section class="content-section" id="anwendungen">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Anwendungsfelder</h2>
+          <p class="section-desc">Industriehallen (Trapezblech) und Automobil</p>
+        </div>
+      </div>
+
+      <div class="app-tabs">
+        <button class="app-tab active" data-app="industrie">Industriehallen</button>
+        <button class="app-tab" data-app="auto">Automobil</button>
+        <button class="app-tab" data-app="vergleich">Vergleich</button>
+      </div>
+
+      <div class="app-content" id="appContent"></div>
+    </section>
+
+    <!-- ── SECTION: LABOR ── -->
+    <section class="content-section" id="labor">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v11m0 0H5a2 2 0 00-2 2v2a2 2 0 002 2h14a2 2 0 002-2v-2a2 2 0 00-2-2h-4m-5 0h5"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Laborprotokoll</h2>
+          <p class="section-desc">34-Schritt Protokoll für 5×5 cm Demokörper auf Metallsubstrat</p>
+        </div>
+      </div>
+
+      <div class="lab-phases">
+        <div class="phase-nav">
+          <button class="phase-btn active" data-phase="0">Phase 1<br/><small>Vorbereitung</small></button>
+          <button class="phase-btn" data-phase="1">Phase 2<br/><small>Beschichtung</small></button>
+          <button class="phase-btn" data-phase="2">Phase 3<br/><small>Kontaktierung</small></button>
+          <button class="phase-btn" data-phase="3">Phase 4<br/><small>Charakterisierung</small></button>
+        </div>
+        <div class="phase-content" id="phaseContent"></div>
+      </div>
+
+      <div class="materials-section">
+        <h3 class="sub-heading">Materialien &amp; Bezugsquellen</h3>
+        <div class="materials-grid" id="materialsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ── SECTION: MARKT ── -->
+    <section class="content-section" id="markt">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Markt &amp; Wirtschaftlichkeit</h2>
+          <p class="section-desc">Rentabilitätsrechnung, Marktreife und europäische Entwicklung</p>
+        </div>
+      </div>
+
+      <div class="market-grid">
+        <div class="market-card">
+          <h3 class="market-card-title">Marktreife nach Technologie</h3>
+          <div class="maturity-bars" id="maturityBars"></div>
+        </div>
+        <div class="market-card">
+          <h3 class="market-card-title">NPV-Rechnung Industriehalle</h3>
+          <div class="npv-scenarios" id="npvScenarios"></div>
+        </div>
+        <div class="market-card wide">
+          <h3 class="market-card-title">Entwicklung in Deutschland &amp; Europa</h3>
+          <div class="eu-dev" id="euDev"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION: ROADMAP ── -->
+    <section class="content-section" id="roadmap">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Roadmap &amp; Ausblick</h2>
+          <p class="section-desc">14-Wochen-Plan und Technologie-Zukunft bis 2040</p>
+        </div>
+      </div>
+
+      <div class="roadmap-container">
+        <div class="roadmap-tabs">
+          <button class="rm-tab active" data-rm="semester">14-Wochen-Plan</button>
+          <button class="rm-tab" data-rm="tech">Technologie-Roadmap</button>
+        </div>
+        <div class="roadmap-content" id="roadmapContent"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="17" stroke="var(--accent)" stroke-width="1.5" fill="none"/>
+          <circle cx="18" cy="18" r="6" fill="var(--accent)" opacity="0.9"/>
+        </svg>
+        <span>Solar Paint · Semesterarbeit 2026</span>
+      </div>
+      <p class="footer-note">Photovoltaische Beschichtungen für Industriehallen und Automobil · Materials Science</p>
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer" class="pplx-credit">Created with Perplexity Computer</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
